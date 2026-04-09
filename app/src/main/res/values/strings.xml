@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartScan AI</string>
+    <string name="tagline">Point. Shoot. Discover anything around you.</string>
+    <string name="btn_start_scanning">📷  Start Scanning</string>
+    <string name="camera_hint">Point at any object, fruit or vegetable</string>
+    <string name="align_hint">Align the item inside the frame</string>
+    <string name="analyzing">Analyzing…</string>
+    <string name="ai_identifying">AI is identifying the item</string>
+    <string name="nutrition_facts">Nutrition Facts</string>
+    <string name="per_100g">per 100g serving</string>
+    <string name="health_benefits">Health Benefits</string>
+    <string name="scan_another">📷  Scan Another</string>
+    <string name="go_home">🏠  Home</string>
+</resources>

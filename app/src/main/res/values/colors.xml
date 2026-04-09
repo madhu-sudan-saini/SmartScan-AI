@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F0C29</color>
+    <color name="bg_mid">#302B63</color>
+    <color name="bg_dark2">#24243E</color>
+    <color name="green_light">#4ADE80</color>
+    <color name="green_dark">#22C55E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="surface">#F1F5F9</color>
+    <color name="text_dark">#1A1A2E</color>
+    <color name="text_gray">#6B7280</color>
+    <color name="text_gray_light">#9CA3AF</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="calories_color">#EE5A24</color>
+    <color name="protein_color">#4834D4</color>
+    <color name="carbs_color">#F0932B</color>
+    <color name="fat_color">#6AB04C</color>
+    <color name="fiber_color">#22A6B3</color>
+    <color name="primary">#4ADE80</color>
+    <color name="primaryVariant">#22C55E</color>
+    <color name="secondary">#302B63</color>
+</resources>

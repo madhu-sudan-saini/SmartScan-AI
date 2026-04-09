@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\manish saini\\.gradle\\daemon\\8.4\\com.fruitscanai.app-mergeDebugResources-41:\\layout\\activity_camera.xml",
+        "source": "C:\\Users\\manish saini\\.gradle\\daemon\\8.4\\com.fruitscanai.app-main-44:\\layout\\activity_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\manish saini\\.gradle\\daemon\\8.4\\com.fruitscanai.app-mergeDebugResources-41:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\manish saini\\.gradle\\daemon\\8.4\\com.fruitscanai.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.fruitscanai.app-mergeDebugResources-41:/layout/activity_result.xml",
+        "source": "com.fruitscanai.app-main-44:/layout/activity_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\manish saini\\.gradle\\daemon\\8.4\\com.fruitscanai.app-mergeDebugResources-41:\\layout\\activity_result.xml",
+        "source": "C:\\Users\\manish saini\\.gradle\\daemon\\8.4\\com.fruitscanai.app-main-44:\\layout\\activity_result.xml"
+    }
+]

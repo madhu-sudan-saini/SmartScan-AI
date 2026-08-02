@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.smartscanai.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.smartscanai.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.smartscanai.app-mergeDebugResources-44:/layout/activity_result.xml",
+        "source": "com.smartscanai.app-main-47:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.smartscanai.app-mergeDebugResources-44:/layout/activity_camera.xml",
+        "source": "com.smartscanai.app-main-47:/layout/activity_camera.xml"
+    }
+]

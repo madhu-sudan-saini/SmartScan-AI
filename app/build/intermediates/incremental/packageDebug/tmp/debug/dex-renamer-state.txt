@@ -1,19 +1,19 @@
-#Thu Apr 09 09:38:59 IST 2026
+#Fri Jul 31 23:19:27 IST 2026
 base.0=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
 base.2=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\11\\classes.dex
-base.3=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\3\\classes.dex
-base.4=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\4\\classes.dex
-base.5=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\6\\classes.dex
-base.6=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\7\\classes.dex
+base.3=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\13\\classes.dex
+base.4=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\14\\classes.dex
+base.5=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\4\\classes.dex
+base.6=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
 base.7=D\:\\Manish saini\\Manish\\B Tech\\Projects\\Image Scan Project\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
 path.0=classes.dex
 path.1=0/classes.dex
 path.2=11/classes.dex
-path.3=3/classes.dex
-path.4=4/classes.dex
-path.5=6/classes.dex
-path.6=7/classes.dex
+path.3=13/classes.dex
+path.4=14/classes.dex
+path.5=4/classes.dex
+path.6=5/classes.dex
 path.7=classes2.dex
 renamed.0=classes.dex
 renamed.1=classes2.dex

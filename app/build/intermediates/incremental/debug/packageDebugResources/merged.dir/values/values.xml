@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F0C29</color>
+    <color name="bg_dark2">#24243E</color>
+    <color name="bg_mid">#302B63</color>
+    <color name="calories_color">#EE5A24</color>
+    <color name="carbs_color">#F0932B</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="fat_color">#6AB04C</color>
+    <color name="fiber_color">#22A6B3</color>
+    <color name="green_dark">#22C55E</color>
+    <color name="green_light">#4ADE80</color>
+    <color name="primary">#4ADE80</color>
+    <color name="primaryVariant">#22C55E</color>
+    <color name="protein_color">#4834D4</color>
+    <color name="secondary">#302B63</color>
+    <color name="surface">#F1F5F9</color>
+    <color name="text_dark">#1A1A2E</color>
+    <color name="text_gray">#6B7280</color>
+    <color name="text_gray_light">#9CA3AF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <string name="ai_identifying">AI is identifying the item</string>
+    <string name="align_hint">Align the item inside the frame</string>
+    <string name="analyzing">Analyzing…</string>
+    <string name="app_name">SmartScan AI</string>
+    <string name="btn_start_scanning">📷  Start Scanning</string>
+    <string name="camera_hint">Point at any object, fruit or vegetable</string>
+    <string name="go_home">🏠  Home</string>
+    <string name="health_benefits">Health Benefits</string>
+    <string name="nutrition_facts">Nutrition Facts</string>
+    <string name="per_100g">per 100g serving</string>
+    <string name="scan_another">📷  Scan Another</string>
+    <string name="tagline">Point. Shoot. Discover anything around you.</string>
+    <style name="FruitChipStyle" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipMinHeight">32dp</item>
+    </style>
+    <style name="Theme.FruitScanAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_light</item>
+        <item name="colorPrimaryVariant">@color/green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="chipStyle">@style/FruitChipStyle</item>
+    </style>
+</resources>
